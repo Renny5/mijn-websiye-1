@@ -1,0 +1,5 @@
+{
+  "name": "Recipe Guru",
+  "description": "An intelligent recipe assistant that suggests delicious meals based on the ingredients you have on hand. Powered by Gemini, it helps you discover new dishes and reduce food waste.",
+  "requestFramePermissions": []
+}
